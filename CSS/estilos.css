@@ -1,0 +1,66 @@
+header {
+    background-color: red;
+    color: white;
+    /*ACTIVAMOS FLEXBOX*/
+    display: flex;
+    /*CENTRADO VERTICAL*/
+    align-items: center;
+    /*DISTRIBUCIÓN HORIZONTAL*/
+    justify-content: space-between;
+    padding: 15px;
+}
+
+main {
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.texto-lista {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.texto-lista:hover {
+    color: white;
+    font-size: 17px;
+}
+
+section {
+    background-color: red;
+    color: white;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 8px;
+}
+
+#Estadio {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px; /*Espacio entre elementos*/
+}
+
+.imagen-estadio {
+    width: 45%;
+}
+
+.imagen-estadio2 {
+    width: 45%;
+}
+
+footer {
+    background-color: red;
+    color: white;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 8px;
+}
+
+.logo-ig {
+    color: white;
+}
+
+.logo-fb {
+    color: white;
+}
